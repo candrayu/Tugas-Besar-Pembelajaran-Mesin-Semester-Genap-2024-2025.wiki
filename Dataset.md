@@ -40,10 +40,8 @@ Dataset ini berisi informasi pelanggan perusahaan telekomunikasi dengan label ch
 ---
 
 ## **Catatan Praproses**
-1. **Missing Values**: 
-   - Kolom `TotalCharges` memiliki 11 nilai kosong (akan diisi median).
-2. **Encoding**:
+1. **Encoding**:
    - Fitur kategorikal seperti `gender` dan `Churn` perlu di-encode (e.g., Label Encoding).
-3. **Scaling**:
+2. **Scaling**:
    - Fitur numerik (`tenure`, `MonthlyCharges`) perlu dinormalisasi.
 
